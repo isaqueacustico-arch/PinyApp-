@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arcade dos 15 anos</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+h1{
+color:#ff4da6;
+}
+
+button{
+display:block;
+width:90%;
+max-width:400px;
+margin:15px auto;
+padding:20px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#ff4da6;
+color:white;
+}
+
+button:hover{
+background:#ff2d8f;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 Arcade dos 15 anos</h1>
+<p>Escolha um jogo</p>
+
+<button onclick="window.location.href='https://play2048.co/'">
+🧠 2048
+</button>
+
+<button onclick="window.location.href='https://www.tetris.com/play-tetris'">
+🧱 Tetris
+</button>
+
+<button onclick="window.location.href='https://poki.com/br/g/subway-surfers'">
+🏃 Subway Surfers
+</button>
+
+<button onclick="window.location.href='https://poki.com/br/g/temple-run-2'">
+🏃 Temple Run
+</button>
+
+<button onclick="window.location.href='https://poki.com/br/g/bubble-shooter'">
+🎯 Bubble Shooter
+</button>
+
+<button onclick="window.location.href='https://poki.com/br/g/stickman-hook'">
+🕸 Stickman Hook
+</button>
+
+<button onclick="window.location.href='https://poki.com/br/g/moto-x3m'">
+🏍 Moto X3M
+</button>
+
+<button onclick="window.location.href='https://quickdraw.withgoogle.com/'">
+✏️ Quick Draw
+</button>
+
+</body>
+</html>
